@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/watch-match",
-  "version": "1.6.179",
+  "version": "1.6.180",
   "description": "Watch files and transform their content",
   "keywords": [
     "watch",
